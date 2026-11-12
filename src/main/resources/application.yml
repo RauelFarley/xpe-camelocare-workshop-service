@@ -1,0 +1,21 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: camelocare-workshop-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/camelocare_workshop_db
+    username: camelocare_workshop_app
+    password: xpe262
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
