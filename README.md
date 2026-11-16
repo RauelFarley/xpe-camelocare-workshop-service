@@ -156,3 +156,10 @@ Autenticação, exclusão de oficinas, agendamentos, controle de ocupação de v
 ## Contexto acadêmico
 
 O CameloCare integra a pós-graduação em Arquitetura de Software com IA da XP Educação.
+
+## Swagger UI e OpenAPI
+
+- [Swagger UI](http://localhost:8082/swagger-ui/index.html)
+- [Documento OpenAPI](http://localhost:8082/v3/api-docs)
+
+Inicie o serviço na porta 8082 e abra a interface para consultar parâmetros, corpos e respostas.
